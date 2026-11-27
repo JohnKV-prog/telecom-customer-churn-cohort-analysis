@@ -1,0 +1,56 @@
+"customer_id","city","tenure_in_months","internet_type_clean","offer_clean","payment_method","monthly_charge","monthly_spend_pct_rank"
+"4060-LDNLU","Diamond Bar",7,"Fiber Optic","None","Bank Withdrawal",96.20,100.0
+"7398-SKNQZ","Downey",3,"Fiber Optic","None","Bank Withdrawal",94.90,99.8
+"3338-CVVEH","Chula Vista",12,"Fiber Optic","Offer D","Bank Withdrawal",94.55,99.6
+"8161-QYMTT","Santa Maria",7,"Fiber Optic","None","Bank Withdrawal",94.10,99.4
+"3318-NMQXL","El Monte",3,"Fiber Optic","Offer E","Bank Withdrawal",92.00,99.3
+"0432-CAJZV","Temecula",3,"Fiber Optic","None","Credit Card",90.70,99.1
+"7928-VJYAB","Lemoore",11,"Fiber Optic","Offer D","Bank Withdrawal",90.60,98.9
+"1941-HOSAM","San Diego",1,"Fiber Optic","None","Bank Withdrawal",90.10,98.7
+"4273-MBHYA","Desert Hot Springs",1,"Fiber Optic","None","Bank Withdrawal",89.35,98.5
+"7577-SWIFR","Glendale",1,"Fiber Optic","None","Bank Withdrawal",89.25,98.3
+"2657-VPXTA","Anza",10,"Fiber Optic","None","Bank Withdrawal",88.85,98.2
+"4633-MKHYU","San Diego",9,"Fiber Optic","Offer E","Credit Card",88.40,98.0
+"7858-GTZSP","San Lucas",12,"Fiber Optic","Offer D","Bank Withdrawal",86.55,97.8
+"3797-FKOGQ","Canoga Park",11,"Fiber Optic","None","Bank Withdrawal",86.20,97.6
+"8734-DKSTZ","Winterhaven",10,"Fiber Optic","Offer D","Bank Withdrawal",85.95,97.4
+"7994-UYIVZ","Miramonte",8,"Fiber Optic","Offer E","Bank Withdrawal",85.65,97.2
+"2215-ZAFGX","La Mesa",9,"Fiber Optic","Offer E","Bank Withdrawal",85.50,97.0
+"4912-PIGUY","Perris",1,"Fiber Optic","Offer E","Bank Withdrawal",84.60,96.9
+"3489-HHPFY","Amboy",2,"Fiber Optic","None","Bank Withdrawal",84.05,96.5
+"8800-JOOCF","Fallbrook",12,"Fiber Optic","None","Bank Withdrawal",84.05,96.5
+"8739-XNIKG","Bakersfield",5,"Fiber Optic","None","Bank Withdrawal",84.00,96.3
+"1508-DFXCU","Riverside",12,"Fiber Optic","None","Bank Withdrawal",81.45,96.1
+"2018-QKYGT","San Gabriel",1,"Fiber Optic","None","Bank Withdrawal",81.05,95.9
+"6786-OBWQR","Nipomo",5,"Fiber Optic","None","Bank Withdrawal",80.85,95.8
+"3191-CSNMG","Upland",3,"Fiber Optic","Offer E","Bank Withdrawal",80.70,95.6
+"7439-DKZTW","Paicines",1,"Fiber Optic","None","Bank Withdrawal",80.55,95.4
+"6357-JJPQT","San Gabriel",3,"Fiber Optic","None","Bank Withdrawal",80.50,95.2
+"2789-HQBOU","Bakersfield",3,"Fiber Optic","Offer E","Bank Withdrawal",80.35,95.0
+"6918-UMQCG","Orange",5,"Fiber Optic","Offer E","Bank Withdrawal",80.20,94.8
+"9696-RMYBA","Los Angeles",5,"Fiber Optic","None","Credit Card",80.10,94.6
+"6496-JDSSB","Oak Park",8,"Fiber Optic","None","Bank Withdrawal",80.00,94.5
+"4234-XTNEA","Irvine",2,"Fiber Optic","None","Bank Withdrawal",79.95,94.1
+"2187-PKZAY","Stevinson",12,"Fiber Optic","None","Bank Withdrawal",79.95,94.1
+"7363-QTBIW","Scotts Valley",9,"Fiber Optic","None","Bank Withdrawal",79.75,93.9
+"6229-LSCKB","Encino",6,"Fiber Optic","Offer E","Bank Withdrawal",79.70,93.7
+"5271-DBYSJ","Berkeley",11,"Fiber Optic","Offer D","Credit Card",79.15,93.5
+"3855-ONCAR","Arcadia",4,"Fiber Optic","None","Credit Card",78.90,93.4
+"6175-IRFIT","Bangor",5,"Fiber Optic","None","Credit Card",78.75,93.2
+"1219-NNDDO","Los Angeles",9,"Fiber Optic","Offer E","Bank Withdrawal",76.85,93.0
+"1689-YQBYY","Los Gatos",12,"Fiber Optic","Offer D","Bank Withdrawal",76.60,92.8
+"5928-QLDHB","San Fernando",9,"Fiber Optic","None","Bank Withdrawal",76.25,92.6
+"3370-HXOPH","Mountain View",3,"Fiber Optic","None","Bank Withdrawal",76.10,92.4
+"7354-OIJLX","Inglewood",9,"Fiber Optic","Offer E","Bank Withdrawal",75.85,92.3
+"5652-MSDEY","Sutter Creek",10,"Fiber Optic","None","Mailed Check",75.75,92.1
+"4749-OJKQU","San Jose",4,"Fiber Optic","None","Bank Withdrawal",75.65,91.9
+"6198-ZFIOJ","Willits",5,"Fiber Optic","None","Bank Withdrawal",75.60,91.7
+"0840-DFEZH","Los Angeles",7,"Fiber Optic","None","Bank Withdrawal",75.35,91.5
+"3199-XGZCY","Granada Hills",8,"Fiber Optic","None","Bank Withdrawal",75.25,91.1
+"5879-SESNB","Moraga",11,"Fiber Optic","Offer D","Bank Withdrawal",75.25,91.1
+"0196-JTUQI","Clarksburg",9,"Fiber Optic","None","Credit Card",75.20,91.0
+"1452-VOQCH","Hinkley",1,"Fiber Optic","None","Bank Withdrawal",75.10,90.8
+"9494-MRNYX","Meadow Valley",10,"Fiber Optic","None","Bank Withdrawal",75.05,90.6
+"4090-KPJIP","Anaheim",3,"Fiber Optic","Offer E","Bank Withdrawal",74.95,90.4
+"6856-RAURS","Rio Oso",2,"Fiber Optic","None","Credit Card",74.90,90.2
+"3030-YDNRM","Pasadena",8,"Fiber Optic","Offer E","Bank Withdrawal",74.85,90.0
