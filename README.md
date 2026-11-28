@@ -84,7 +84,11 @@ High churn erodes subscription margins and forces teams to overspend on customer
 ---
 
 ## Power BI Dashboard & Repository Structure
-* **Dashboard (`powerbi/`):** *Executive Churn Overview (powerbi/page1_executive_overview.png)*
+* **Dashboard (`powerbi/`):**
+![Executive Churn Overview](powerbi/page1_executive_overview.png)
+![Churn Risk Demographics](powerbi/page2_retention_targets.png)
+
+* 
 ```markdown
 ├── data/
 │   └── high_risk_retention_targets.csv
